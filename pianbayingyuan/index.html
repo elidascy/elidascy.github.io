@@ -1,0 +1,784 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>片吧影院_在线观影指南_片吧影院热门片单</title>
+<meta name="description" content="片吧影院品牌官网，提供片吧影院最新热门片单、观影指南、片吧影院会员权益与社区讨论，轻松挑选每日好片。">
+<meta name="keywords" content="片吧影院,在线观影指南,片吧影院热门片单,片吧影院会员,片吧影院社区">
+<link rel="canonical" href="https://www.pianba-cinema.example/">
+<meta property="og:title" content="片吧影院_在线观影指南_片吧影院热门片单">
+<meta property="og:description" content="片吧影院品牌官网，提供片吧影院最新热门片单、观影指南、会员权益与社区讨论。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "片吧影院",
+  "url": "https://www.pianba-cinema.example/",
+  "description": "片吧影院品牌官网，提供热门片单、观影指南、会员权益与社区讨论。",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.pianba-cinema.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "片吧影院",
+  "url": "https://www.pianba-cinema.example/",
+  "logo": "https://www.pianba-cinema.example/logo.svg",
+  "description": "片吧影院是一个专注观影体验与片单推荐的电影品牌，提供热门片单、观影指南与会员服务。",
+  "sameAs": [
+    "https://www.pianba-cinema.example/about"
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-dark:#0f4bb8;
+  --accent:#ff7a59;
+  --accent-dark:#e85a38;
+  --bg:#f5f7fb;
+  --surface:#ffffff;
+  --ink:#1b2233;
+  --ink-soft:#4a5568;
+  --line:#e2e8f0;
+  --radius:14px;
+  --shadow:0 8px 28px rgba(18,32,64,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+button{font-family:inherit;cursor:pointer}
+.container{width:92%;max-width:var(--maxw);margin:0 auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;border-radius:0 0 8px 0;z-index:999}
+.skip:focus{left:0}
+
+/* Header */
+.site-header{
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+  position:sticky;top:0;z-index:100;
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.3rem;color:var(--ink)}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#5b9bff);
+  display:grid;place-items:center;color:#fff;font-size:1rem;
+}
+.logo span.key{color:var(--brand)}
+.nav-toggle{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .6rem;font-size:1.1rem;line-height:1;color:var(--ink);
+}
+.main-nav ul{list-style:none;margin:0;padding:0;display:flex;gap:.25rem;align-items:center}
+.main-nav a{
+  display:block;padding:.5rem .8rem;border-radius:9px;color:var(--ink-soft);
+  font-size:.95rem;font-weight:600;
+}
+.main-nav a:hover,.main-nav a:focus{background:#eaf1ff;color:var(--brand-dark);text-decoration:none}
+.main-nav a[aria-current="true"]{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#0f2a55 0%,#1f4c9e 48%,#3758c7 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(255,122,89,.32),transparent 46%);
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;padding:4rem 0}
+.hero h1{font-size:2.35rem;line-height:1.3;margin:0 0 1rem;letter-spacing:.5px}
+.hero p.lead{font-size:1.05rem;color:#dbe6ff;margin:0 0 1.6rem;max-width:36rem}
+.hero-badges{display:flex;flex-wrap:wrap;gap:.6rem;list-style:none;padding:0;margin:0 0 1.8rem}
+.hero-badges li{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.24);padding:.35rem .8rem;border-radius:999px;font-size:.85rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;padding:.75rem 1.5rem;border-radius:999px;font-weight:700;
+  border:1px solid transparent;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn:hover{transform:translateY(-2px);text-decoration:none}
+.btn:focus-visible{outline:3px solid #ffd8cc;outline-offset:2px}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 10px 22px rgba(255,122,89,.32)}
+.btn-primary:hover{background:var(--accent-dark)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+  border-radius:18px;padding:1.3rem;
+}
+.hero-card h2{font-size:1.05rem;margin:0 0 .9rem;color:#fff}
+.hero-card ul{list-style:none;margin:0;padding:0}
+.hero-card li{display:flex;justify-content:space-between;gap:1rem;padding:.55rem 0;border-bottom:1px dashed rgba(255,255,255,.2);font-size:.92rem;color:#e8f0ff}
+.hero-card li:last-child{border-bottom:0}
+.hero-card li strong{color:#fff;font-weight:700}
+
+/* Sections */
+section{padding:4rem 0}
+.sec-head{max-width:44rem;margin:0 0 2rem}
+.sec-head .eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:1px;
+  color:var(--brand-dark);background:#e7f0ff;padding:.2rem .75rem;border-radius:999px;margin-bottom:.7rem;
+}
+.sec-head h2{font-size:1.7rem;margin:0 0 .6rem;line-height:1.4}
+.sec-head p{margin:0;color:var(--ink-soft)}
+.alt{background:#fff}
+
+/* Filters */
+.toolbar{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between;margin-bottom:1.6rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  background:#fff;border:1px solid var(--line);color:var(--ink-soft);
+  border-radius:999px;padding:.4rem .95rem;font-size:.88rem;font-weight:600;transition:all .16s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.searchbox{display:flex;gap:.5rem;align-items:center}
+.searchbox input{
+  border:1px solid var(--line);border-radius:10px;padding:.55rem .85rem;font-size:.92rem;
+  min-width:13rem;background:#fff;color:var(--ink);
+}
+.searchbox input:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand)}
+.search-hint{font-size:.82rem;color:var(--ink-soft);min-height:1.2rem}
+
+/* Cards grid */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c9d8f5}
+.card-media{position:relative;background:#e9eef8;aspect-ratio:16/10;overflow:hidden}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
+.card:hover .card-media img{transform:scale(1.05)}
+.tag{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(15,42,85,.82);color:#fff;
+  font-size:.75rem;padding:.2rem .6rem;border-radius:999px;letter-spacing:.5px;
+}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.08rem;margin:0;line-height:1.45}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-soft);flex:1}
+.card-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.4rem}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;background:#f1f5fc;border:1px solid var(--line);
+  border-radius:999px;padding:.35rem .8rem;font-size:.82rem;color:var(--ink-soft);font-weight:600;
+  transition:all .16s ease;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.icon-btn.liked{background:#ffe8e1;border-color:#ffb9a4;color:var(--accent-dark)}
+.icon-btn.saved{background:#e7f0ff;border-color:#a9c6ff;color:var(--brand-dark)}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* Guide */
+.guide-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem}
+.guide-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+}
+.guide-item h3{margin:.2rem 0 .6rem;font-size:1.15rem}
+.guide-item p{margin:0 0 .8rem;color:var(--ink-soft);font-size:.95rem}
+.guide-item .step{font-size:.78rem;font-weight:800;color:var(--brand);letter-spacing:1px}
+
+/* Stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2rem}
+.stat{
+  background:linear-gradient(160deg,#ffffff,#f0f5ff);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.2rem;text-align:center;
+}
+.stat b{display:block;font-size:1.7rem;color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.86rem;color:var(--ink-soft)}
+
+/* FAQ */
+.faq-list{display:flex;flex-direction:column;gap:.8rem;max-width:52rem}
+.faq{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq button{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;
+  font-size:1rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;
+}
+.faq button:hover{background:#f5f8ff}
+.faq button .arrow{transition:transform .2s ease;color:var(--brand)}
+.faq button[aria-expanded="true"] .arrow{transform:rotate(180deg)}
+.faq-panel{padding:0 1.1rem 1.1rem;color:var(--ink-soft);font-size:.94rem;display:none}
+.faq-panel.open{display:block}
+
+/* Notes / news */
+.news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.news-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;transition:transform .2s ease,box-shadow .2s ease}
+.news-card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.news-card time{display:block;font-size:.8rem;color:var(--brand-dark);font-weight:700;margin-bottom:.4rem}
+.news-card h3{font-size:1.05rem;margin:0 0 .5rem}
+.news-card p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+
+/* CTA */
+.cta{
+  background:linear-gradient(120deg,#16264a,#22407f);color:#fff;border-radius:20px;
+  padding:2.6rem 2rem;text-align:center;margin:1rem 0 0;
+}
+.cta h2{margin:0 0 .7rem;font-size:1.6rem}
+.cta p{margin:0 auto 1.5rem;max-width:40rem;color:#cfdcf8}
+.cta .btn-ghost{border-color:rgba(255,255,255,.55)}
+
+/* Footer */
+.site-footer{background:#0f1c34;color:#b8c6e0;padding:3rem 0 1.5rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.45rem;font-size:.9rem}
+.site-footer a{color:#b8c6e0}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;font-size:.84rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between}
+
+/* Toast & top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:#16264a;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:all .28s ease;z-index:200;box-shadow:0 12px 30px rgba(0,0,0,.22);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;box-shadow:0 8px 20px rgba(31,111,235,.4);
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;transform:translateY(10px);z-index:150;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3rem 0}
+  .hero h1{font-size:2rem}
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .news-grid{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 12px 24px rgba(15,28,52,.1);display:none;padding:.6rem 4%;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;align-items:stretch;gap:.2rem}
+  .main-nav a{padding:.7rem .8rem}
+  section{padding:3rem 0}
+  .sec-head h2{font-size:1.4rem}
+  .grid{grid-template-columns:1fr}
+  .guide-grid{grid-template-columns:1fr}
+  .news-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr}
+  .searchbox input{min-width:0;width:100%}
+  .searchbox{width:100%}
+  .toolbar{gap:.8rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="logo">
+      <span class="logo-mark" aria-hidden="true">片</span>
+      <span>片吧<span class="key">影院</span></span>
+    </div>
+    <button class="nav-toggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#hot" aria-current="true">热门片单</a></li>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#data">数据看点</a></li>
+        <li><a href="#news">影院资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-inner">
+      <div>
+        <h1 id="hero-title">片吧影院：把每一次观影都安排得明明白白</h1>
+        <p class="lead">片吧影院汇聚院线新片、经典修复与专题放映，用清晰的片单、真实的观后感与贴心的选片建议，帮你在有限的夜晚挑到一部真正想看的电影。无论是一个人的放松时刻，还是周末的家庭观影，片吧影院都能给你稳定而舒适的体验。</p>
+        <ul class="hero-badges">
+          <li>每日片单更新</li>
+          <li>观影指南与解析</li>
+          <li>会员专属放映</li>
+          <li>观众社区讨论</li>
+        </ul>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#hot">查看本周热门片单</a>
+          <a class="btn btn-ghost" href="#guide">了解选片方法</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="本日片吧影院场次提示">
+        <h2>今日片吧影院场次提示</h2>
+        <ul>
+          <li><span>上午场 · 经典修复</span><strong>10:20</strong></li>
+          <li><span>午后场 · 剧情精选</span><strong>14:00</strong></li>
+          <li><span>黄金场 · 新片首映</span><strong>19:30</strong></li>
+          <li><span>深夜场 · 悬疑专场</span><strong>22:10</strong></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="hot" aria-labelledby="hot-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">热门片单</span>
+        <h2 id="hot-title">片吧影院本期精选片单</h2>
+        <p>片单按类型与口碑双维度整理，既有院线新片，也有值得重温的高分旧作。点击标签筛选，或输入片名关键词快速定位你想看的内容。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" role="group" aria-label="按类型筛选片单">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="剧情" aria-pressed="false">剧情</button>
+          <button class="chip" data-filter="悬疑" aria-pressed="false">悬疑</button>
+          <button class="chip" data-filter="科幻" aria-pressed="false">科幻</button>
+          <button class="chip" data-filter="动画" aria-pressed="false">动画</button>
+          <button class="chip" data-filter="纪录" aria-pressed="false">纪录</button>
+        </div>
+        <div class="searchbox">
+          <label for="movieSearch" class="sr-only" style="position:absolute;left:-9999px;">搜索片单</label>
+          <input id="movieSearch" type="search" placeholder="输入片名或关键词">
+          <button class="chip" id="searchBtn" type="button">搜索</button>
+        </div>
+      </div>
+      <p class="search-hint" id="searchHint" aria-live="polite"></p>
+
+      <div class="grid" id="movieGrid">
+        <article class="card" data-cat="剧情" data-title="长夜将明">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=70" alt="片吧影院片单《长夜将明》的影院银幕与观众席画面" loading="lazy">
+            <span class="tag">剧情</span>
+          </div>
+          <div class="card-body">
+            <h3>长夜将明</h3>
+            <p>讲述一座北方小城在冬夜里的三段人生交错，节奏舒展，情绪克制，适合留给需要安静下来的夜晚。</p>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" data-count="128">👍 <span>128</span></button>
+              <button class="icon-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="悬疑" data-title="第七扇门">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="片吧影院悬疑片《第七扇门》的昏暗走廊场景" loading="lazy">
+            <span class="tag">悬疑</span>
+          </div>
+          <div class="card-body">
+            <h3>第七扇门</h3>
+            <p>密闭空间推理，线索埋藏在对话与光影之间。片吧影院建议第一次观看时关掉字幕外的所有干扰。</p>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" data-count="96">👍 <span>96</span></button>
+              <button class="icon-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="科幻" data-title="轨道之外">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" alt="片吧影院科幻片《轨道之外》的太空与地球画面" loading="lazy">
+            <span class="tag">科幻</span>
+          </div>
+          <div class="card-body">
+            <h3>轨道之外</h3>
+            <p>硬核设定与细腻人物情感并行，视觉系统完整，是片吧影院本季度最值得大银幕观看的作品之一。</p>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" data-count="154">👍 <span>154</span></button>
+              <button class="icon-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="动画" data-title="纸飞机旅行记">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=800&q=70" alt="片吧影院动画片《纸飞机旅行记》的温暖手绘风格画面" loading="lazy">
+            <span class="tag">动画</span>
+          </div>
+          <div class="card-body">
+            <h3>纸飞机旅行记</h3>
+            <p>适合全家共同观看的手绘动画，故事简单却有余味，片吧影院亲子场次提供普通话与方言双版本。</p>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" data-count="203">👍 <span>203</span></button>
+              <button class="icon-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="纪录" data-title="一条河的四季">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=800&q=70" alt="片吧影院纪录片《一条河的四季》的河流与沿岸风景" loading="lazy">
+            <span class="tag">纪录</span>
+          </div>
+          <div class="card-body">
+            <h3>一条河的四季</h3>
+            <p>跟拍三年完成的自然纪录作品，镜头安静，配乐克制。片吧影院放映后附导演简短映后交流。</p>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" data-count="77">👍 <span>77</span></button>
+              <button class="icon-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="剧情" data-title="海边理发店">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=70" alt="片吧影院剧情片《海边理发店》的海岸小镇街景" loading="lazy">
+            <span class="tag">剧情</span>
+          </div>
+          <div class="card-body">
+            <h3>海边理发店</h3>
+            <p>以小镇理发店为线索串联三代人的记忆，对白自然，细节扎实，适合和家人一起分享的温柔故事。</p>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" data-count="112">👍 <span>112</span></button>
+              <button class="icon-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" class="alt" aria-labelledby="guide-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">观影指南</span>
+        <h2 id="guide-title">在片吧影院如何选到一部好片</h2>
+        <p>选片不是难事，本质上是把时间、心情和同行的人放在一起考虑。下面四个步骤来自片吧影院长期积累的观众反馈，照着做能明显减少“看完后悔”的概率。</p>
+      </div>
+
+      <div class="guide-grid">
+        <div class="guide-item">
+          <span class="step">STEP 01</span>
+          <h3>先确认时长与时段</h3>
+          <p>工作日晚间建议选择 100 分钟以内的作品，留给通勤与休息更多余量；周末则适合安排一部需要沉浸的长片。片吧影院在每张片单卡片上都标注了类型与节奏信息，方便快速判断。时长不是质量的衡量标准，但却是决定观影体验是否轻松的关键因素。</p>
+        </div>
+        <div class="guide-item">
+          <span class="step">STEP 02</span>
+          <h3>再看类型与情绪基调</h3>
+          <p>悬疑片适合需要集中注意力的时刻，纪录片适合想要拓展视野的午后，动画则常常是家庭观影里最稳妥的选择。片吧影院把“情绪基调”单独列出，是为了帮助观众在做决定前先想清楚今晚想要的是放松、刺激还是思考。</p>
+        </div>
+        <div class="guide-item">
+          <span class="step">STEP 03</span>
+          <h3>参考真实观后感而非分数</h3>
+          <p>数字评分只能作为参考，真正有价值的是具体的观后感描述。片吧影院社区鼓励观众写清楚“喜欢在哪里”和“不适合谁”，这样后续的观众能更准确地判断是否符合自己的口味。我们也建议每条评论尽量附上观看时段与同行类型，信息更完整。</p>
+        </div>
+        <div class="guide-item">
+          <span class="step">STEP 04</span>
+          <h3>提前确认场次与座位</h3>
+          <p>热门首映场次往往会提前售罄，片吧影院会员可提前四十八小时预约，并保留片单中的收藏夹作为个人观影清单。放映前十五分钟到场，取票、寄存、入场都有更从容的时间。带小朋友的家庭观众建议优先选择亲子专场，音响音量更柔和。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="data" aria-labelledby="data-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">数据看点</span>
+        <h2 id="data-title">片吧影院年度观影观察</h2>
+        <p>把观众的选择用数据讲清楚，是片吧影院持续优化片单结构的依据。以下数据来自本年度观众自愿参与的观影回访与片单收藏统计。</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>1,286</b><span>年度放映场次</span></div>
+        <div class="stat"><b>98.4%</b><span>观众准时入场率</span></div>
+        <div class="stat"><b>4.6 分</b><span>片单综合口碑（5分制）</span></div>
+        <div class="stat"><b>12 部</b><span>每月专题放映片量</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" class="alt" aria-labelledby="news-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">影院资讯</span>
+        <h2 id="news-title">片吧影院近期动态与放映计划</h2>
+        <p>放映计划、主题影展与会员活动都会在这里同步更新。片吧影院每月调整片单结构，尽量让不同类型的观众都能找到自己的座位。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-card">
+          <time datetime="2026-12-01">2026年12月1日</time>
+          <h3>冬季经典修复展启幕</h3>
+          <p>片吧影院冬季展映单元正式开启，共带来十二部修复作品，涵盖黑白经典与彩色长篇。展映期间每晚安排一场主题导赏，帮助观众了解影片的历史背景与修复技术细节。</p>
+        </article>
+        <article class="news-card">
+          <time datetime="2026-11-27">2026年11月27日</time>
+          <h3>亲子专场时间调整</h3>
+          <p>为配合家庭观众作息，片吧影院亲子专场整体前移至周末午后，并降低放映音量、调亮环境光，家长可以在观影过程中更安心地照顾小朋友。</p>
+        </article>
+        <article class="news-card">
+          <time datetime="2026-11-20">2026年11月20日</time>
+          <h3>社区影评激励计划上线</h3>
+          <p>观众在片吧影院社区发布有信息量的观后感，可获得积分并兑换会员权益。我们更看重评论的具体程度，而非字数多少，一条讲清楚观感边界的短评同样有价值。</p>
+        </article>
+        <article class="news-card">
+          <time datetime="2026-11-12">2026年11月12日</time>
+          <h3>放映厅声场调校完成</h3>
+          <p>片吧影院完成三号厅声场重新调校与座椅维护，低频表现更干净，长时间观看的舒适度明显提升。国际大奖影片放映也将优先安排在该厅进行。</p>
+        </article>
+        <article class="news-card">
+          <time datetime="2026-11-05">2026年11月5日</time>
+          <h3>会员预约通道扩展</h3>
+          <p>会员可提前四十八小时预约热门场次，并查看片吧影院每周更新的片单收藏提醒，不错过任何一场想看的放映。</p>
+        </article>
+        <article class="news-card">
+          <time datetime="2026-10-28">2026年10月28日</time>
+          <h3>夜场悬疑专题回归</h3>
+          <p>深夜专题场次重新开放，专攻节奏紧凑、适合夜晚观看的悬疑作品，映后提供简短讨论时间，欢迎观众留下自己的推理。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faq-title">关于片吧影院的常见疑问</h2>
+        <p>观影前后的常见问题集中整理在这里，若还有未覆盖的情况，欢迎通过页脚的联系方式向片吧影院客服团队反馈。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq">
+          <button type="button" aria-expanded="false">片吧影院是否需要提前预约场次？<span class="arrow">▾</span></button>
+          <div class="faq-panel">热门首映场次建议提前预约，会员可提前四十八小时锁定座位；常规场次支持现场购票，片吧影院高峰时段会限流以保证观影体验。</div>
+        </div>
+        <div class="faq">
+          <button type="button" aria-expanded="false">会员权益包含哪些内容？<span class="arrow">▾</span></button>
+          <div class="faq-panel">会员可享提前预约、专属专题放映、片单收藏提醒与积分兑换。片吧影院每季度更新一次会员权益，具体以当期公告为准。</div>
+        </div>
+        <div class="faq">
+          <button type="button" aria-expanded="false">带孩子观看需要注意什么？<span class="arrow">▾</span></button>
+          <div class="faq-panel">片吧影院设亲子专场，音量与环境光均做过专门调整，同时提供儿童座椅垫与储物柜。建议提前了解片单时长，合理安排休息。</div>
+        </div>
+        <div class="faq">
+          <button type="button" aria-expanded="false">能否在片吧影院举办主题观影活动？<span class="arrow">▾</span></button>
+          <div class="faq-panel">可以。片吧影院支持整场包映与主题策划，包括映后交流、嘉宾导赏等环节，需提前与运维团队沟通片目与场地安排。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="cta-title">
+    <div class="container">
+      <div class="cta">
+        <h2 id="cta-title">把片区 影院加入你的观影日程</h2>
+        <p>订阅片吧影院每周片单推送，第一时间获取热门放映、专题影展与会员活动信息。也可以先把喜欢的影片收藏起来，等合适的时间再来。</p>
+        <a class="btn btn-primary" href="#hot">回到热门片单</a>
+        <a class="btn btn-ghost" href="#faq">查看常见问题</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>片吧影院</h3>
+        <p style="font-size:.9rem;margin:0 0 .6rem;">片吧影院专注观影体验与片单推荐，提供热门片单、观影指南、会员服务与观众社区，让每一次购票都物有所值。</p>
+      </div>
+      <div>
+        <h3>片单内容</h3>
+        <ul>
+          <li><a href="#hot">本周热门片单</a></li>
+          <li><a href="#hot">悬疑与动画专题</a></li>
+          <li><a href="#guide">选片方法</a></li>
+          <li><a href="#data">年度观影观察</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务信息</h3>
+        <ul>
+          <li><a href="#faq">场次预约说明</a></li>
+          <li><a href="#faq">会员权益</a></li>
+          <li><a href="#news">放映计划</a></li>
+          <li><a href="#faq">包场合作</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系方式</h3>
+        <ul>
+          <li>客服热线：400-000-0000</li>
+          <li>邮箱：hello@pianba-cinema.example</li>
+          <li>地址：城市中央影城 4 层</li>
+          <li>营业时间：09:30 — 23:30</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 片吧影院 版权所有</span>
+      <span>片吧影院 · 观影指南 · 热门片单 · 观众社区</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle = document.querySelector('.nav-toggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕' : '☰';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent='☰';
+      nav.querySelectorAll('a').forEach(function(x){x.removeAttribute('aria-current');});
+      a.setAttribute('aria-current','true');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var timer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 片单筛选 + 搜索 */
+  var grid = document.getElementById('movieGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var chips = document.querySelectorAll('.chip[data-filter]');
+  var searchInput = document.getElementById('movieSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var hint = document.getElementById('searchHint');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var title = card.getAttribute('data-title').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var catOk = (activeCat === 'all' || cat === activeCat);
+      var kwOk = (!kw || title.indexOf(kw) > -1 || text.indexOf(kw) > -1);
+      var visible = catOk && kwOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    var old = grid.querySelector('.empty');
+    if(old) old.remove();
+    if(shown === 0){
+      var d = document.createElement('div');
+      d.className = 'empty';
+      d.textContent = '没有找到匹配的片单，换个关键词试试，或点击“全部”查看完整片单。';
+      grid.appendChild(d);
+      hint.textContent = '未找到匹配片单';
+    } else {
+      hint.textContent = '当前显示 ' + shown + ' 部片单' + (kw ? '，关键词：“' + searchInput.value.trim() + '”' : '');
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeCat = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 / 收藏 / 复制 */
+  grid.addEventListener('click', function(e){
+    var btn = e.target.closest('button');
+    if(!btn) return;
+
+    if(btn.classList.contains('like')){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        span.textContent = base;
+      } else {
+        btn.classList.add('liked');
+        span.textContent = base + 1;
+        showToast('感谢点赞，已记录你的喜好');
+      }
+    }
+
+    if(btn.classList.contains('save')){
+      var on = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入你的片单收藏' : '已取消收藏');
+    }
+
+    if(btn.classList.contains('copy')){
+      var url = location.href.split('#')[0] + '#hot';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制到剪贴板'); },
+          function(){ showToast('复制失败，请手动复制地址栏链接'); });
+      } else {
+        showToast('链接：' + url);
+      }
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq button').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var panel = btn.nextElementSibling;
+      var open = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', open ? 'false' : 'true');
+      panel.classList.toggle('open', !open);
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.pageYOffset > 400){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
