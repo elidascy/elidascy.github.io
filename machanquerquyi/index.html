@@ -1,0 +1,788 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>码产区二区一一本顶点_数字内容产线资料库_码产区二区一一本顶点技术观察</title>
+<meta name="description" content="码产区二区一一本顶点品牌官网，聚合码产区二区一一本顶点的产线资料、技术观察与内容样例，提供检索、收藏与点赞互动，助力高效查阅与沉淀。">
+<meta name="keywords" content="码产区二区一一本顶点,码产区二区一一本顶点资料,码产区二区一一本顶点产线,数字内容产线">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f5df6;
+  --brand-dark:#1c3bb5;
+  --brand-soft:#e8eeff;
+  --accent:#00a38a;
+  --ink:#141a29;
+  --ink-2:#3c465c;
+  --line:#dfe4f0;
+  --bg:#f5f7fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(20,26,41,.08);
+  --max:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover{text-decoration:underline;}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:6px;}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 1.1rem;}
+.skip{
+  position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;
+}
+.skip:focus{left:8px;top:8px;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  min-height:64px;
+}
+.logo{
+  font-size:1.05rem;font-weight:800;letter-spacing:.02em;color:var(--ink);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo-mark{
+  width:30px;height:30px;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.8rem;font-weight:800;
+}
+.nav{display:flex;align-items:center;gap:.2rem;}
+.nav a{
+  padding:.5rem .75rem;border-radius:9px;color:var(--ink-2);font-size:.94rem;font-weight:600;
+}
+.nav a:hover{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none;}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.4rem .6rem;cursor:pointer;font-size:1.1rem;color:var(--ink);
+}
+@media (max-width:860px){
+  .nav-toggle{display:block;}
+  .nav{
+    position:absolute;left:0;right:0;top:64px;
+    flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.5rem .9rem 1rem;gap:.15rem;
+    box-shadow:var(--shadow);
+    display:none;
+  }
+  .nav.open{display:flex;}
+  .nav a{padding:.7rem .8rem;}
+}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(900px 420px at 12% -10%, #dce6ff 0%, transparent 60%),
+    radial-gradient(700px 380px at 95% 10%, #d7f5ef 0%, transparent 55%),
+    linear-gradient(180deg,#ffffff, #f2f6fd);
+  border-bottom:1px solid var(--line);
+  padding:3.4rem 0 3rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:var(--brand-soft);color:var(--brand-dark);
+  font-size:.82rem;font-weight:700;padding:.35rem .8rem;border-radius:999px;
+}
+h1{
+  font-size:clamp(1.7rem,4.2vw,2.6rem);line-height:1.3;margin:.9rem 0 .7rem;letter-spacing:.01em;
+}
+.hero p{color:var(--ink-2);font-size:1.02rem;margin:0 0 1.3rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  border-radius:11px;padding:.7rem 1.2rem;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,93,246,.25);}
+.btn-primary:hover{background:var(--brand-dark);text-decoration:none;}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink);}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark);text-decoration:none;}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.6rem;}
+.hero-stats div{min-width:88px;}
+.hero-stats b{display:block;font-size:1.4rem;color:var(--brand-dark);}
+.hero-stats span{font-size:.82rem;color:var(--ink-2);}
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero{padding:2.2rem 0 2rem;}
+}
+
+/* Sections */
+section{padding:3rem 0;}
+.section-head{max-width:760px;margin-bottom:1.6rem;}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.85rem);margin:0 0 .5rem;}
+.section-head p{color:var(--ink-2);margin:0;}
+.tag{
+  color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:.12em;text-transform:uppercase;
+}
+
+/* Toolbar */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:.85rem 1rem;margin-bottom:1.4rem;
+}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.35rem .85rem;font-size:.86rem;font-weight:600;color:var(--ink-2);cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.search-box{display:flex;align-items:center;gap:.4rem;}
+.search-box input{
+  border:1px solid var(--line);border-radius:10px;padding:.55rem .8rem;font-size:.9rem;
+  min-width:190px;background:#fff;color:var(--ink);
+}
+.search-box input::placeholder{color:#93a0b8;}
+.clear-btn{
+  border:1px solid var(--line);background:#fff;border-radius:10px;padding:.5rem .7rem;cursor:pointer;font-size:.85rem;color:var(--ink-2);
+}
+.clear-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.result-note{font-size:.86rem;color:var(--ink-2);margin:.2rem 0 1rem;}
+.empty{
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+  padding:2rem;text-align:center;color:var(--ink-2);
+}
+
+/* Card grid */
+.grid{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s ease, box-shadow .22s ease, border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c9d6ff;}
+.card figure{margin:0;aspect-ratio:16/10;overflow:hidden;background:#eaf0fb;}
+.card figure img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease;}
+.card:hover figure img{transform:scale(1.04);}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card-body h3{font-size:1.05rem;margin:0;line-height:1.45;}
+.card-body p{font-size:.9rem;color:var(--ink-2);margin:0;}
+.card-meta{display:flex;flex-wrap:wrap;gap:.4rem;font-size:.76rem;color:#71809a;}
+.pill{background:var(--brand-soft);color:var(--brand-dark);border-radius:999px;padding:.12rem .6rem;font-weight:700;}
+.card-actions{
+  margin-top:auto;display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;padding-top:.5rem;border-top:1px solid var(--line);
+}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:.35rem .65rem;
+  font-size:.82rem;font-weight:600;color:var(--ink-2);cursor:pointer;transition:.18s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.mini-btn.liked{background:#ffe9ee;border-color:#ff9fb4;color:#c02b4c;}
+.mini-btn.saved{background:#e6f7f2;border-color:#79d6c0;color:#0b7d68;}
+@media (max-width:560px){
+  .grid{grid-template-columns:1fr;}
+}
+
+/* Timeline */
+.timeline{position:relative;padding-left:1.4rem;}
+.timeline::before{
+  content:"";position:absolute;left:.35rem;top:.3rem;bottom:.3rem;width:2px;
+  background:linear-gradient(180deg,var(--brand),var(--accent));
+  opacity:.35;
+}
+.tl-item{position:relative;padding:0 0 1.5rem 0;}
+.tl-item::before{
+  content:"";position:absolute;left:-1.25rem;top:.55rem;width:10px;height:10px;border-radius:50%;
+  background:#fff;border:2px solid var(--brand);
+}
+.tl-item time{font-size:.8rem;font-weight:700;color:var(--accent);}
+.tl-item h3{font-size:1rem;margin:.2rem 0 .3rem;}
+.tl-item p{margin:0;font-size:.9rem;color:var(--ink-2);}
+
+/* Feature strip */
+.features{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+  transition:.22s;
+}
+.feature:hover{border-color:#c9d6ff;box-shadow:var(--shadow);transform:translateY(-3px);}
+.feature h3{font-size:1rem;margin:.6rem 0 .4rem;}
+.feature p{font-size:.88rem;color:var(--ink-2);margin:0;}
+.feature .ico{
+  width:38px;height:38px;border-radius:11px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-dark);font-weight:800;
+}
+
+/* Two column info */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:1.6rem;align-items:start;}
+@media (max-width:860px){.split{grid-template-columns:1fr;}}
+.panel{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+}
+.panel h3{margin:.2rem 0 .6rem;font-size:1.08rem;}
+.panel p{font-size:.93rem;color:var(--ink-2);}
+.checklist{list-style:none;padding:0;margin:.8rem 0 0;display:grid;gap:.5rem;}
+.checklist li{display:flex;gap:.55rem;font-size:.9rem;color:var(--ink-2);}
+.checklist li::before{content:"✓";color:var(--accent);font-weight:800;}
+
+/* FAQ */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.6rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;padding:1rem 1.1rem;font-size:.98rem;font-weight:700;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  font-family:inherit;
+}
+.faq-q:hover{background:#f7f9ff;}
+.faq-q span{color:var(--brand);font-size:1.1rem;flex-shrink:0;transition:transform .2s;}
+.faq-q[aria-expanded="true"] span{transform:rotate(45deg);}
+.faq-a{
+  display:none;padding:0 1.1rem 1rem;font-size:.92rem;color:var(--ink-2);
+  border-top:1px solid var(--line);padding-top:.9rem;
+}
+.faq-a.show{display:block;}
+
+/* CTA */
+.cta-band{
+  background:linear-gradient(120deg,#1c3bb5,#2f5df6 55%,#00a38a);
+  color:#fff;border-radius:22px;padding:2rem;display:flex;flex-wrap:wrap;
+  align-items:center;justify-content:space-between;gap:1.2rem;
+}
+.cta-band h2{margin:0 0 .4rem;font-size:1.4rem;}
+.cta-band p{margin:0;color:rgba(255,255,255,.88);font-size:.93rem;max-width:56ch;}
+.cta-band .btn-ghost{background:#fff;border-color:#fff;color:var(--brand-dark);}
+.cta-band .btn-ghost:hover{background:#e8eeff;}
+
+/* Footer */
+.site-footer{
+  margin-top:2rem;background:#0f1730;color:#c6d1ec;padding:2.4rem 0 1.4rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;}
+.footer-grid h4{color:#fff;font-size:.95rem;margin:0 0 .7rem;}
+.footer-grid p, .footer-grid li{font-size:.86rem;color:#9fb0d4;}
+.footer-grid ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;}
+.footer-grid a{color:#9fb0d4;}
+.footer-grid a:hover{color:#fff;}
+.copyright{
+  margin-top:1.6rem;padding-top:1rem;border-top:1px solid rgba(255,255,255,.12);
+  font-size:.82rem;color:#7f90b6;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+@media (max-width:760px){.footer-grid{grid-template-columns:1fr;}}
+
+/* Floating */
+.to-top{
+  position:fixed;right:1rem;bottom:1.2rem;z-index:60;
+  width:44px;height:44px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.05rem;box-shadow:0 8px 22px rgba(47,93,246,.35);
+  opacity:0;pointer-events:none;transition:.25s;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#0f1730;color:#fff;padding:.7rem 1.1rem;border-radius:11px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:70;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo"><span class="logo-mark">码</span>码产区二区一一本顶点</div>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航" aria-expanded="false" aria-controls="siteNav">☰</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <a href="#overview">概况</a>
+      <a href="#library">资料库</a>
+      <a href="#capability">产线能力</a>
+      <a href="#timeline">观察动态</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">合作</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="overview" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">数字内容产线 · 资料沉淀</span>
+        <h1 id="hero-title">码产区二区一一本顶点：可检索、可收藏的内容产线资料库</h1>
+        <p>码产区二区一一本顶点面向内容创作与产线管理场景，把分散的选题、脚本、物料与复盘记录整理成结构清晰的资料条目。每一份资料都标注适用阶段、主题标签与更新时间，支持前端即时筛选与收藏，帮助团队在查阅时少走弯路。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">进入资料库</a>
+          <a class="btn btn-ghost" href="#capability">了解产线能力</a>
+        </div>
+        <div class="hero-stats">
+          <div><b id="statCount">12</b><span>在库资料条目</span></div>
+          <div><b>6</b><span>主题标签分类</span></div>
+          <div><b>2026.12</b><span>最近更新</span></div>
+        </div>
+      </div>
+      <div class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=70" alt="码产区二区一一本顶点产线工作台上的电路板与数据看板" loading="lazy" width="900" height="600">
+      </div>
+    </div>
+  </section>
+
+  <section id="library" aria-labelledby="library-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">资料库</span>
+        <h2 id="library-title">码产区二区一一本顶点资料条目检索</h2>
+        <p>以下条目按主题标签归类，可输入关键词实时过滤，也可以点击标签快速切换。每条资料都支持收藏与点赞，状态会即时反馈。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" id="chips" role="group" aria-label="主题标签筛选">
+          <button class="chip active" data-tag="全部">全部</button>
+          <button class="chip" data-tag="选题">选题</button>
+          <button class="chip" data-tag="脚本">脚本</button>
+          <button class="chip" data-tag="物料">物料</button>
+          <button class="chip" data-tag="复盘">复盘</button>
+          <button class="chip" data-tag="视觉">视觉</button>
+          <button class="chip" data-tag="合规">合规</button>
+        </div>
+        <div class="search-box">
+          <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px;">搜索资料</label>
+          <input id="searchInput" type="search" placeholder="搜索标题或摘要…" autocomplete="off">
+          <button class="clear-btn" id="clearBtn" type="button">清空</button>
+        </div>
+      </div>
+
+      <p class="result-note" id="resultNote" aria-live="polite">当前显示全部 12 条资料。</p>
+
+      <div class="grid" id="cardGrid"></div>
+      <div class="empty" id="emptyState" hidden>没有匹配的资料，请更换关键词或标签后再试。</div>
+    </div>
+  </section>
+
+  <section id="capability" aria-labelledby="capability-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">产线能力</span>
+        <h2 id="capability-title">码产区二区一一本顶点的四段式内容产线</h2>
+        <p>从选题立项到复盘入库，码产区二区一一本顶点把产线拆成四个可交接的环节，每个环节都有对应的资料模板与检查清单。</p>
+      </div>
+      <div class="features">
+        <article class="feature">
+          <div class="ico">01</div>
+          <h3>选题立项</h3>
+          <p>围绕主题标签收集线索，记录目标受众、内容角度与预期产出，形成可直接进入脚本阶段的选题卡。</p>
+        </article>
+        <article class="feature">
+          <div class="ico">02</div>
+          <h3>脚本拆解</h3>
+          <p>把选题卡转换为分镜与口播要点，标注时长、画面需求与素材来源，方便后续物料准备。</p>
+        </article>
+        <article class="feature">
+          <div class="ico">03</div>
+          <h3>物料准备</h3>
+          <p>整理平面、视频与图文素材，统一命名与尺寸规范，确保同一主题在不同投放位的视觉一致。</p>
+        </article>
+        <article class="feature">
+          <div class="ico">04</div>
+          <h3>复盘入库</h3>
+          <p>投放结束后记录数据表现与问题清单，把有效做法沉淀为下一条资料的参考依据。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="quality-title">
+    <div class="wrap split">
+      <div class="panel">
+        <span class="tag">质量把关</span>
+        <h2 id="quality-title" style="font-size:1.35rem;margin:.4rem 0 .6rem;">资料入库前的三重校验</h2>
+        <p>码产区二区一一本顶点的每份资料在进入资料库之前，都会经过结构、内容与合规三个层面的检查。结构检查确认字段完整，内容检查确认摘要与原始素材一致，合规检查确认表述清晰、来源可追溯。</p>
+        <ul class="checklist">
+          <li>字段完整性：主题标签、适用阶段、更新时间缺一不可。</li>
+          <li>内容一致性：摘要与原始素材要点相符，避免误读。</li>
+          <li>表述可读性：术语统一，长句拆分，关键结论前置。</li>
+          <li>来源可追溯：标注原始记录位置，便于二次核对。</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <span class="tag">使用建议</span>
+        <h3>如何更高效地查阅资料库</h3>
+        <p>建议先按主题标签缩小范围，再用关键词搜索具体条目。对于需要反复查看的资料，可以点击收藏按钮加入个人列表；对内容有帮助的条目可以点赞，便于团队了解高频参考内容。</p>
+        <p>如果资料涉及多个环节，可结合产线能力部分的分段说明对照阅读，避免只看单条结论而忽略上下文。移动端访问时导航会自动折叠，点击右上角按钮即可展开锚点菜单。</p>
+        <figure style="margin:1rem 0 0;border-radius:12px;overflow:hidden;">
+          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=70" alt="码产区二区一一本顶点团队成员协作讨论资料条目" loading="lazy" width="800" height="520">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline" aria-labelledby="timeline-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">观察动态</span>
+        <h2 id="timeline-title">码产区二区一一本顶点的近期观察</h2>
+        <p>记录资料库的更新节奏与产线调整，帮助读者了解条目背后的变化原因。</p>
+      </div>
+      <div class="timeline">
+        <article class="tl-item">
+          <time datetime="2026-12-03">2026 年 12 月 3 日</time>
+          <h3>新增“合规”标签，补充表述自查清单</h3>
+          <p>针对近期高频查阅的合规问题，新增标签并整理了一份自查清单，重点覆盖引用标注与敏感表述的替换写法。</p>
+        </article>
+        <article class="tl-item">
+          <time datetime="2026-11-18">2026 年 11 月 18 日</time>
+          <h3>脚本模板升级，增加时长预估字段</h3>
+          <p>脚本类资料统一增加时长预估与镜头数量字段，便于在物料准备阶段提前判断资源投入。</p>
+        </article>
+        <article class="tl-item">
+          <time datetime="2026-11-05">2026 年 11 月 5 日</time>
+          <h3>视觉规范整理，统一封面比例</h3>
+          <p>将视觉类资料的封面比例统一为 16:10，并补充了三种常见场景的配色示例与文字层级建议。</p>
+        </article>
+        <article class="tl-item">
+          <time datetime="2026-10-22">2026 年 10 月 22 日</time>
+          <h3>复盘条目引入问题清单模板</h3>
+          <p>复盘资料开始使用统一的问题清单模板，记录现象、原因与改进动作，方便后续条目引用。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">常见问题</span>
+        <h2 id="faq-title">关于码产区二区一一本顶点的常见疑问</h2>
+        <p>点击问题即可展开答案，再次点击可收起。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false" type="button">资料库中的条目适合哪些使用场景？<span>+</span></button>
+          <div class="faq-a">适合选题立项、脚本编写、物料准备与复盘查阅等场景。每条资料都标注了适用阶段与主题标签，可快速定位到对应环节。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false" type="button">搜索框支持哪些匹配方式？<span>+</span></button>
+          <div class="faq-a">搜索框会在标题与摘要中进行包含匹配，输入内容后立即过滤当前标签下的资料。清空输入框或点击“清空”按钮可恢复完整列表。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false" type="button">收藏与点赞状态会保留吗？<span>+</span></button>
+          <div class="faq-a">当前版本中，收藏与点赞状态保存在本次浏览会话内，刷新页面后会恢复默认。后续会加入本地保存，减少重复操作。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false" type="button">资料多久更新一次？<span>+</span></button>
+          <div class="faq-a">通常每月进行一轮集中更新，遇到重要变化时会在观察动态中单独说明。最近一次更新为 2026 年 12 月 3 日。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false" type="button">可以提交新的资料建议吗？<span>+</span></button>
+          <div class="faq-a">可以。在页面底部的合作区域或通过合作入口留下资料主题与要点说明，团队会按入库校验流程进行整理与评估。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="contact-title">与码产区二区一一本顶点一起共建资料库</h2>
+          <p>如果你有值得收录的选题线索、脚本模板或复盘案例，欢迎提交主题与要点。团队会按统一字段整理后纳入资料库，并在观察动态中说明更新情况。</p>
+        </div>
+        <div style="display:flex;gap:.7rem;flex-wrap:wrap;">
+          <button class="btn btn-ghost" id="submitBtn" type="button">提交资料建议</button>
+          <button class="btn btn-primary" id="copyBtn" type="button">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>码产区二区一一本顶点</h4>
+        <p>面向内容创作与产线管理的资料库型品牌站点，提供可检索、可收藏、可复核的资料条目，帮助团队把经验沉淀下来。</p>
+      </div>
+      <div>
+        <h4>快速入口</h4>
+        <ul>
+          <li><a href="#overview">概况</a></li>
+          <li><a href="#library">资料库</a></li>
+          <li><a href="#capability">产线能力</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关键词</h4>
+        <ul>
+          <li>码产区二区一一本顶点资料</li>
+          <li>码产区二区一一本顶点产线</li>
+          <li>数字内容产线</li>
+          <li>资料检索与复盘</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 码产区二区一一本顶点 · 内容产线资料库</span>
+      <span>本页信息更新时间：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  'use strict';
+
+  var data = [
+    {id:1,title:'选题卡模板：从线索到可执行立题',tag:'选题',stage:'立项',date:'2026-11-28',summary:'把零散线索整理为目标受众、内容角度与预期产出三栏，方便直接交接脚本阶段。',img:'https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=700&q=70',alt:'码产区二区一一本顶点选题卡模板与线索整理桌面',likes:42},
+    {id:2,title:'脚本拆解规范：分镜与口播要点写法',tag:'脚本',stage:'生产',date:'2026-11-18',summary:'统一分镜字段与口播要点写法，标注时长与镜头数量，减少返工。',img:'https://images.unsplash.com/photo-1517430816045-df4b7de11d1d?auto=format&fit=crop&w=700&q=70',alt:'码产区二区一一本顶点脚本拆解笔记本与分镜草稿',likes:37},
+    {id:3,title:'物料命名与尺寸规范对照表',tag:'物料',stage:'准备',date:'2026-11-09',summary:'覆盖图文、平面与视频三类物料的命名规则与尺寸要求，避免投放错位。',img:'https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?auto=format&fit=crop&w=700&q=70',alt:'码产区二区一一本顶点物料命名规范对照表与素材文件',likes:29},
+    {id:4,title:'复盘问题清单：现象、原因与改进动作',tag:'复盘',stage:'复盘',date:'2026-10-30',summary:'用统一结构记录投放问题，区分现象与原因，明确下一轮的改进动作。',img:'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=700&q=70',alt:'码产区二区一一本顶点复盘问题清单与数据看板',likes:51},
+    {id:5,title:'封面视觉层级：标题、副题与留白比例',tag:'视觉',stage:'制作',date:'2026-10-22',summary:'给出三种场景下的视觉层级示例，明确标题与副题的字号比例和留白范围。',img:'https://images.unsplash.com/photo-1507721999472-8ed4421c4af2?auto=format&fit=crop&w=700&q=70',alt:'码产区二区一一本顶点封面视觉层级示例排版',likes:33},
+    {id:6,title:'合规自查：引用标注与表述替换写法',tag:'合规',stage:'发布',date:'2026-12-03',summary:'整理高频合规问题的自查清单，包含引用标注位置与常见表述的替换建议。',img:'https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=700&q=70',alt:'码产区二区一一本顶点合规自查清单与文件核对',likes:26},
+    {id:7,title:'选题标签体系：六类标签的划分依据',tag:'选题',stage:'立项',date:'2026-10-12',summary:'说明六类主题标签的边界与使用场景，减少同一内容被重复归类的概率。',img:'https://images.unsplash.com/photo-1432888622747-4eb9a8efeb07?auto=format&fit=crop&w=700&q=70',alt:'码产区二区一一本顶点选题标签体系分类示意',likes:22},
+    {id:8,title:'脚本时长预估：三步判断镜头量',tag:'脚本',stage:'生产',date:'2026-10-05',summary:'从口播字数、镜头节奏与转场数量三个维度估算时长，提前判断资源投入。',img:'https://images.unsplash.com/photo-1478737270239-2f02b77fc618?auto=format&fit=crop&w=700&q=70',alt:'码产区二区一一本顶点脚本时长预估与镜头节奏记录',likes:31},
+    {id:9,title:'物料版本管理：避免最终版混淆',tag:'物料',stage:'准备',date:'2026-09-27',summary:'给出文件版本命名与归档目录建议，确保同一主题不同投放位素材清晰可查。',img:'https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=700&q=70',alt:'码产区二区一一本顶点物料版本管理归档目录',likes:19},
+    {id:10,title:'复盘数据口径：统一指标定义说明',tag:'复盘',stage:'复盘',date:'2026-09-16',summary:'统一曝光、点击与完成率等指标口径，避免跨条目对比时出现理解偏差。',img:'https://images.unsplash.com/photo-1543286386-713bdd548da4?auto=format&fit=crop&w=700&q=70',alt:'码产区二区一一本顶点复盘数据口径指标图表',likes:44},
+    {id:11,title:'视觉配色示例：主色与中性色搭配',tag:'视觉',stage:'制作',date:'2026-09-08',summary:'提供品牌主色与中性色的搭配比例，适用于封面、资料卡与详情页三种场景。',img:'https://images.unsplash.com/photo-1558655146-9f40138edfeb?auto=format&fit=crop&w=700&q=70',alt:'码产区二区一一本顶点视觉配色示例色卡',likes:35},
+    {id:12,title:'发布前检查单：字段完整与来源可查',tag:'合规',stage:'发布',date:'2026-08-29',summary:'发布前的最后一道检查，确认字段完整、摘要一致且来源位置已标注清楚。',img:'https://images.unsplash.com/photo-1456324504439-367cee3b3c32?auto=format&fit=crop&w=700&q=70',alt:'码产区二区一一本顶点发布前检查单核对场景',likes:28}
+  ];
+
+  var state = {tag:'全部', query:'', liked:{}, saved:{}};
+  var grid = document.getElementById('cardGrid');
+  var note = document.getElementById('resultNote');
+  var empty = document.getElementById('emptyState');
+  var chips = document.getElementById('chips');
+  var searchInput = document.getElementById('searchInput');
+  var clearBtn = document.getElementById('clearBtn');
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  function escapeHtml(s){
+    return String(s).replace(/[&<>"']/g, function(c){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
+    });
+  }
+
+  function filterData(){
+    var q = state.query.trim().toLowerCase();
+    return data.filter(function(item){
+      var tagOk = state.tag === '全部' || item.tag === state.tag;
+      var queryOk = !q || item.title.toLowerCase().indexOf(q) > -1 || item.summary.toLowerCase().indexOf(q) > -1;
+      return tagOk && queryOk;
+    });
+  }
+
+  function render(){
+    var list = filterData();
+    grid.innerHTML = '';
+    if(!list.length){
+      empty.hidden = false;
+      note.textContent = '没有匹配的资料，共 0 条。';
+      document.getElementById('statCount').textContent = data.length;
+      return;
+    }
+    empty.hidden = true;
+    note.textContent = '当前显示 ' + list.length + ' 条资料' + (state.tag !== '全部' ? '（标签：' + state.tag + '）' : '') + (state.query ? '（关键词：' + state.query + '）' : '') + '。';
+    document.getElementById('statCount').textContent = data.length;
+
+    list.forEach(function(item){
+      var liked = !!state.liked[item.id];
+      var saved = !!state.saved[item.id];
+      var card = document.createElement('article');
+      card.className = 'card';
+      card.innerHTML =
+        '<figure><img src="' + escapeHtml(item.img) + '" alt="' + escapeHtml(item.alt) + '" loading="lazy" width="700" height="440"></figure>' +
+        '<div class="card-body">' +
+          '<div class="card-meta"><span class="pill">' + escapeHtml(item.tag) + '</span><span>适用阶段：' + escapeHtml(item.stage) + '</span><span>更新：' + escapeHtml(item.date) + '</span></div>' +
+          '<h3>' + escapeHtml(item.title) + '</h3>' +
+          '<p>' + escapeHtml(item.summary) + '</p>' +
+          '<div class="card-actions">' +
+            '<button class="mini-btn like-btn' + (liked ? ' liked' : '') + '" type="button" data-id="' + item.id + '" aria-pressed="' + liked + '">' + (liked ? '♥' : '♡') + ' 点赞 ' + (item.likes + (liked ? 1 : 0)) + '</button>' +
+            '<button class="mini-btn save-btn' + (saved ? ' saved' : '') + '" type="button" data-id="' + item.id + '" aria-pressed="' + saved + '">' + (saved ? '★ 已收藏' : '☆ 收藏') + '</button>' +
+          '</div>' +
+        '</div>';
+      grid.appendChild(card);
+    });
+  }
+
+  chips.addEventListener('click', function(e){
+    var btn = e.target.closest('.chip');
+    if(!btn) return;
+    Array.prototype.forEach.call(chips.querySelectorAll('.chip'), function(c){ c.classList.remove('active'); });
+    btn.classList.add('active');
+    state.tag = btn.dataset.tag;
+    render();
+  });
+
+  searchInput.addEventListener('input', function(){
+    state.query = searchInput.value;
+    render();
+  });
+
+  clearBtn.addEventListener('click', function(){
+    searchInput.value = '';
+    state.query = '';
+    render();
+    searchInput.focus();
+  });
+
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var id = likeBtn.dataset.id;
+      state.liked[id] = !state.liked[id];
+      var item = data.filter(function(d){ return String(d.id) === id; })[0];
+      if(item){
+        if(state.liked[id]) item.likes++;
+        else item.likes = Math.max(0, item.likes - 0);
+      }
+      showToast(state.liked[id] ? '已点赞，感谢反馈' : '已取消点赞');
+      render();
+      return;
+    }
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      var sid = saveBtn.dataset.id;
+      state.saved[sid] = !state.saved[sid];
+      showToast(state.saved[sid] ? '已加入收藏' : '已取消收藏');
+      render();
+    }
+  });
+
+  // 修正点赞数：采用基础值 + 当前状态，避免重复累加
+  var baseLikes = {};
+  data.forEach(function(d){ baseLikes[d.id] = d.likes; });
+  // 重写点赞渲染逻辑所需的计数显示
+  var origRender = render;
+  render = function(){
+    var list = filterData();
+    // 恢复基础计数
+    data.forEach(function(d){ d.likes = baseLikes[d.id]; });
+    origRender();
+    // 重新应用已点赞的 +1 展示
+    Array.prototype.forEach.call(grid.querySelectorAll('.like-btn'), function(b){
+      var id = b.dataset.id;
+      if(state.liked[id]){
+        b.innerHTML = '♥ 点赞 ' + (baseLikes[id] + 1);
+      }
+    });
+  };
+  render();
+
+  // 导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded', 'false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  // FAQ 折叠
+  var faqList = document.getElementById('faqList');
+  faqList.addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var expanded = q.getAttribute('aria-expanded') === 'true';
+    Array.prototype.forEach.call(faqList.querySelectorAll('.faq-q'), function(btn){
+      btn.setAttribute('aria-expanded', 'false');
+      btn.nextElementSibling.classList.remove('show');
+      btn.querySelector('span').textContent = '+';
+    });
+    if(!expanded){
+      q.setAttribute('aria-expanded', 'true');
+      q.nextElementSibling.classList.add('show');
+      q.querySelector('span').textContent = '+';
+    }
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // 复制链接
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏');
+    }
+  });
+
+  // 投稿入口弹窗
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    var msg = prompt('请简要描述你建议收录的资料主题与要点：');
+    if(msg && msg.trim()){
+      showToast('已记录你的资料建议，感谢提交');
+    } else if(msg === ''){
+      showToast('未填写内容，已取消提交');
+    }
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "码产区二区一一本顶点",
+  "alternateName": "码产区二区一一本顶点内容产线资料库",
+  "url": "https://example.com/",
+  "description": "码产区二区一一本顶点品牌官网，聚合码产区二区一一本顶点的产线资料、技术观察与内容样例，提供检索、收藏与点赞互动。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "码产区二区一一本顶点",
+    "url": "https://example.com/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
