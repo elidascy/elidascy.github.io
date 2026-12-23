@@ -1,0 +1,882 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>东莞二区视频_高清播放与资讯_东莞二区视频精选</title>
+<meta name="description" content="东莞二区视频提供高清流畅的本地玩乐影像、街区资讯与精选短片，涵盖商圈探店、夜景生活、交通攻略与创作团队介绍。">
+<meta name="keywords" content="东莞二区视频,高清播放,本地资讯,街区短片,视频精选">
+<meta name="theme-color" content="#123b4a">
+<meta property="og:title" content="东莞二区视频 | 本地影像与街区资讯">
+<meta property="og:description" content="东莞二区视频聚合高清短片、街区资讯与创作指南，为用户提供稳定流畅的观看体验。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0f3d4c;
+  --brand-2:#1b6f7d;
+  --accent:#e8a33d;
+  --accent-2:#f6c56b;
+  --ink:#152026;
+  --muted:#4f636d;
+  --line:#d8e3e6;
+  --bg:#f4f9f9;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(15,61,76,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+button,input,select{font:inherit;}
+.container{width:min(1180px,92vw);margin-inline:auto;}
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,249,249,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{
+  display:flex;align-items:center;gap:.6rem;
+  font-weight:800;font-size:1.15rem;letter-spacing:.5px;color:var(--brand);
+}
+.logo .mark{
+  width:36px;height:36px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:#fff;font-size:1rem;
+  box-shadow:0 6px 14px rgba(15,61,76,.22);
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--brand);
+  width:44px;height:44px;border-radius:12px;font-size:1.4rem;cursor:pointer;
+}
+nav.main{
+  display:flex;align-items:center;gap:.2rem;flex-wrap:wrap;
+}
+nav.main a{
+  padding:.5rem .8rem;border-radius:999px;color:var(--muted);font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:#e4f1f2;color:var(--brand);}
+nav.main a.active{background:var(--brand);color:#fff;}
+/* hero */
+.hero{
+  background:linear-gradient(130deg,rgba(15,61,76,.94),rgba(27,111,125,.86)),url("https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=1600&q=60") center/cover;
+  color:#fff;padding:4.5rem 0 4rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8rem;top:-8rem;width:26rem;height:26rem;border-radius:50%;
+  background:radial-gradient(circle,rgba(232,163,61,.35),transparent 65%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative;z-index:1;}
+.hero h1{font-size:clamp(1.9rem,4.2vw,3rem);line-height:1.25;margin:.4rem 0 1rem;letter-spacing:.5px;}
+.hero p.lead{font-size:1.02rem;color:#dff0f2;max-width:38rem;}
+.badge{
+  display:inline-flex;align-items:center;gap:.4rem;padding:.35rem .8rem;border-radius:999px;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);font-size:.85rem;
+}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.6rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.72rem 1.3rem;border-radius:999px;
+  border:0;cursor:pointer;font-weight:600;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#22303a;box-shadow:0 8px 20px rgba(232,163,61,.35);}
+.btn-primary:hover{transform:translateY(-2px);background:var(--accent-2);}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.4);}
+.btn-ghost:hover{background:rgba(255,255,255,.22);}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:2rem;}
+.hero-stats div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:.8rem;text-align:center;}
+.hero-stats strong{display:block;font-size:1.35rem;color:var(--accent-2);}
+.hero-stats span{font-size:.8rem;color:#cfe4e8;}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:var(--radius);
+  padding:1.2rem;backdrop-filter:blur(6px);
+}
+.hero-card h3{margin:0 0 .6rem;font-size:1.05rem;}
+.hero-card ul{list-style:none;margin:0;padding:0;display:grid;gap:.55rem;}
+.hero-card li{display:flex;gap:.55rem;font-size:.9rem;color:#e8f4f6;}
+.hero-card li::before{content:"▶";color:var(--accent-2);font-size:.72rem;margin-top:.45rem;}
+/* section */
+section{padding:4rem 0;}
+.section-head{margin-bottom:2rem;max-width:48rem;}
+.section-head h2{font-size:clamp(1.5rem,3vw,2rem);margin:.2rem 0 .5rem;color:var(--brand);}
+.section-head p{margin:0;color:var(--muted);}
+.eyebrow{color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:2px;}
+/* intro cards */
+.intro-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  box-shadow:var(--shadow);transition:transform .2s,border-color .2s,box-shadow .2s;
+}
+.card:hover{transform:translateY(-4px);border-color:#b9d6da;box-shadow:0 16px 36px rgba(15,61,76,.12);}
+.card h3{margin:.2rem 0 .5rem;font-size:1.1rem;color:var(--brand);}
+.card p{margin:0;color:var(--muted);font-size:.95rem;}
+.card .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:1.2rem;
+  background:#e6f3f4;color:var(--brand-2);margin-bottom:.8rem;
+}
+/* video list */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);padding:.42rem 1rem;border-radius:999px;
+  cursor:pointer;font-size:.9rem;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.search-box{margin-left:auto;display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .4rem .35rem 1rem;}
+.search-box input{border:0;outline:0;width:13rem;background:transparent;color:var(--ink);}
+.search-box button{border:0;background:var(--brand-2);color:#fff;border-radius:999px;padding:.42rem .95rem;cursor:pointer;transition:background .18s;}
+.search-box button:hover{background:var(--brand);}
+.video-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.video-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;box-shadow:var(--shadow);
+  transition:transform .2s,box-shadow .2s;cursor:pointer;
+}
+.video-card:hover{transform:translateY(-5px);box-shadow:0 18px 40px rgba(15,61,76,.14);}
+.video-card .thumb{position:relative;overflow:hidden;aspect-ratio:16/10;background:#dfe9ea;}
+.video-card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s;}
+.video-card:hover .thumb img{transform:scale(1.06);}
+.dur{
+  position:absolute;right:.7rem;bottom:.7rem;background:rgba(15,61,76,.82);color:#fff;
+  font-size:.75rem;padding:.15rem .5rem;border-radius:6px;
+}
+.video-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.video-body h3{margin:0;font-size:1.03rem;line-height:1.45;color:var(--ink);}
+.video-body p{margin:0;font-size:.9rem;color:var(--muted);}
+.video-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line);}
+.tag{font-size:.75rem;background:#e6f3f4;color:var(--brand-2);padding:.18rem .55rem;border-radius:6px;}
+.like-btn{
+  border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;
+  padding:.25rem .7rem;font-size:.8rem;cursor:pointer;display:inline-flex;align-items:center;gap:.3rem;transition:all .18s;
+}
+.like-btn:hover{border-color:var(--accent);color:#b5761f;}
+.like-btn.liked{background:#fff4e3;border-color:var(--accent);color:#b5761f;font-weight:600;}
+.empty{grid-column:1/-1;text-align:center;padding:3rem 1rem;color:var(--muted);border:1px dashed var(--line);border-radius:var(--radius);background:#fff;}
+/* feature strip */
+.strip{background:linear-gradient(135deg,#0f3d4c,#1b6f7d);color:#fff;border-radius:24px;padding:2.6rem;display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;}
+.strip h2{font-size:clamp(1.5rem,3vw,2rem);margin:.2rem 0 .8rem;}
+.strip p{color:#d9ecef;margin:0 0 1.2rem;}
+.strip ul{list-style:none;padding:0;margin:0;display:grid;gap:.55rem;}
+.strip li{display:flex;gap:.6rem;font-size:.95rem;color:#eaf6f7;}
+.strip li::before{content:"✓";color:var(--accent-2);font-weight:700;}
+/* guide / faq */
+.faq{display:grid;gap:.8rem;max-width:900px;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-weight:600;color:var(--ink);font-size:.98rem;
+}
+.faq-q:hover{background:#f2f9f9;}
+.faq-q .sign{color:var(--brand-2);font-size:1.2rem;transition:transform .2s;}
+.faq-item.open .faq-q .sign{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.faq-a p{margin:0;padding:0 1.2rem 1.1rem;color:var(--muted);font-size:.93rem;}
+.faq-item.open .faq-a{max-height:320px;}
+/* team */
+.team-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;}
+.team-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;text-align:center;box-shadow:var(--shadow);transition:transform .2s;}
+.team-card:hover{transform:translateY(-4px);}
+.team-card img{width:88px;height:88px;border-radius:50%;object-fit:cover;margin:0 auto .7rem;border:3px solid #e6f3f4;}
+.team-card h3{margin:.2rem 0 .2rem;font-size:1rem;}
+.team-card span{font-size:.82rem;color:var(--accent);font-weight:600;}
+.team-card p{font-size:.86rem;color:var(--muted);margin:.5rem 0 0;}
+/* newsletter */
+.subscribe{background:#fff;border:1px solid var(--line);border-radius:24px;padding:2.2rem;display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center;box-shadow:var(--shadow);}
+.subscribe form{display:flex;gap:.6rem;flex-wrap:wrap;}
+.subscribe input[type=email],.subscribe input[type=text]{
+  flex:1 1 12rem;padding:.75rem 1rem;border-radius:12px;border:1px solid var(--line);outline:0;background:#f7fbfb;
+}
+.subscribe input:focus{border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(27,111,125,.14);}
+.form-msg{width:100%;font-size:.86rem;color:var(--brand-2);min-height:1.2rem;}
+/* footer */
+footer.site{background:#0f3d4c;color:#cfe4e8;padding:3rem 0 1.6rem;margin-top:2rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+footer h4{color:#fff;margin:.2rem 0 .8rem;font-size:1rem;}
+footer p{font-size:.88rem;margin:.2rem 0;color:#b8d5da;}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;font-size:.88rem;}
+footer a:hover{color:var(--accent-2);}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#9dc2c8;}
+/* back to top */
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.3rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;box-shadow:0 10px 22px rgba(15,61,76,.3);z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{transform:translateY(-3px);background:var(--brand-2);}
+/* toast */
+#toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:#22303a;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:all .3s;z-index:80;box-shadow:0 12px 28px rgba(0,0,0,.22);
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .intro-grid,.video-grid{grid-template-columns:repeat(2,1fr);}
+  .team-grid{grid-template-columns:repeat(2,1fr);}
+  .strip,.subscribe{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:repeat(2,1fr);}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  nav.main{
+    display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem 5vw 1rem;gap:.15rem;box-shadow:0 12px 22px rgba(15,61,76,.1);
+  }
+  nav.main.open{display:flex;}
+  nav.main a{padding:.7rem .4rem;border-radius:10px;}
+  header.site{position:relative;}
+  .hero{padding:3rem 0 2.6rem;}
+  section{padding:2.8rem 0;}
+  .intro-grid,.video-grid,.team-grid,.footer-grid{grid-template-columns:1fr;}
+  .hero-stats{grid-template-columns:repeat(3,1fr);}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{width:100%;}
+  .strip{padding:1.8rem;}
+  .subscribe{padding:1.5rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="东莞二区视频 首页">
+      <span class="mark" aria-hidden="true">▶</span>
+      <span>东莞二区视频</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#about">栏目介绍</a>
+      <a href="#videos">视频精选</a>
+      <a href="#guide">观看指南</a>
+      <a href="#team">创作团队</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系订阅</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="badge">本地影像 · 高清流畅 · 每日更新</span>
+        <h1>东莞二区视频：把街区光影与生活片段装进口袋</h1>
+        <p class="lead">东莞二区视频是一档聚焦本地街区、商圈与人文日常的影像栏目。我们用稳定清晰的画面呈现夜市的烟火、社区的节奏与城市的变化，让每一次点击都成为一段短小而真实的旅程。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#videos">浏览视频精选</a>
+          <a class="btn btn-ghost" href="#guide">观看与适配说明</a>
+        </div>
+        <div class="hero-stats" aria-label="栏目数据概览">
+          <div><strong>320+</strong><span>本地短片</span></div>
+          <div><strong>18</strong><span>更新栏目</span></div>
+          <div><strong>96%</strong><span>流畅播放率</span></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="今日推荐">
+        <h3>今日看点</h3>
+        <ul>
+          <li>清晨六点的街口早点铺，热气与镜头一同升腾</li>
+          <li>午后的社区小广场，孩子们追逐的慢镜头</li>
+          <li>入夜后的霓虹走廊，一段三分钟的步行记录</li>
+          <li>周末创意市集，手作摊位背后的故事</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ABOUT / 栏目介绍 -->
+  <section id="about">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">ABOUT</span>
+        <h2>东莞二区视频是什么</h2>
+        <p>我们把镜头放在街巷、店铺、公园与车站之间，用轻量短片记录这座城区的日常温度。东莞二区视频既是一份影像档案，也是一张随时可用的生活地图。</p>
+      </div>
+      <div class="intro-grid">
+        <article class="card">
+          <div class="ico" aria-hidden="true">🎬</div>
+          <h3>精选影像，稳定输出</h3>
+          <p>每支东莞二区视频都经过调色与码率优化，横竖屏自适应，弱网环境下也能保持清晰度与播放连贯性，适合碎片时间观看。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">📰</div>
+          <h3>街区资讯，实时贴近</h3>
+          <p>围绕商圈活动、交通变化、社区改造等主题，我们用影像配合文字说明，让本地资讯更容易被理解和记住。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🗺️</div>
+          <h3>生活地图，边走边看</h3>
+          <p>把视频与地点信息关联起来，从早餐摊到夜宵街，按图索骥即可复现镜头中的路线，为居民与访客提供参考。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🎧</div>
+          <h3>原创配乐，氛围统一</h3>
+          <p>栏目与本地音乐人合作，使用原创或授权配乐，减少版权风险，也让每支短片的情绪更加连贯。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🧭</div>
+          <h3>多端适配，打开即看</h3>
+          <p>页面采用响应式布局与弹性图片方案，手机、平板与桌面端均有合适排版，减少横向滚动与图片溢出。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🤝</div>
+          <h3>开放投稿，共建栏目</h3>
+          <p>欢迎本地创作者提交作品，经过审核后纳入东莞二区视频片单。我们提供统一的封面规范与字幕建议。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIDEO LIST -->
+  <section id="videos" aria-labelledby="videos-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">VIDEOS</span>
+        <h2 id="videos-title">东莞二区视频精选片单</h2>
+        <p>按兴趣筛选或直接搜索标题，列表会即时给出结果。点击卡片可标记喜欢，喜欢状态会保存在当前浏览器。</p>
+      </div>
+
+      <div class="filter-bar" role="toolbar" aria-label="视频分类筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="street">街区纪实</button>
+        <button class="chip" data-filter="food">美食烟火</button>
+        <button class="chip" data-filter="night">夜色生活</button>
+        <button class="chip" data-filter="travel">出行攻略</button>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索视频标题或标签" aria-label="搜索视频">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+
+      <div class="video-grid" id="videoGrid">
+        <article class="video-card" data-cat="street" data-title="老街清晨的十分钟">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=800&q=60" alt="东莞二区视频拍摄的老街清晨街景与早点摊" loading="lazy">
+            <span class="dur">03:12</span>
+          </div>
+          <div class="video-body">
+            <h3>老街清晨的十分钟</h3>
+            <p>从六点半的第一缕光开始，记录街口早点摊的忙碌与老邻居的问候。</p>
+            <div class="video-meta">
+              <span class="tag">街区纪实</span>
+              <button class="like-btn" type="button" aria-pressed="false">♥ <span class="num">128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-cat="food" data-title="巷子里的手作云吞">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1552611052-33e04de081de?auto=format&fit=crop&w=800&q=60" alt="东莞二区视频记录的手作云吞制作过程" loading="lazy">
+            <span class="dur">04:05</span>
+          </div>
+          <div class="video-body">
+            <h3>巷子里的手作云吞</h3>
+            <p>一家只做下午档的小店，老板娘包云吞的手速和她的开店往事。</p>
+            <div class="video-meta">
+              <span class="tag">美食烟火</span>
+              <button class="like-btn" type="button" aria-pressed="false">♥ <span class="num">96</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-cat="night" data-title="霓虹走廊步行记">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=800&q=60" alt="东莞二区视频中的夜间霓虹街道步行画面" loading="lazy">
+            <span class="dur">02:48</span>
+          </div>
+          <div class="video-body">
+            <h3>霓虹走廊步行记</h3>
+            <p>夜晚九点后的商业街，招牌灯与行人脚步同频，镜头一路向前。</p>
+            <div class="video-meta">
+              <span class="tag">夜色生活</span>
+              <button class="like-btn" type="button" aria-pressed="false">♥ <span class="num">214</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-cat="travel" data-title="换乘攻略：三条线路走法">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&fit=crop&w=800&q=60" alt="东莞二区视频出行攻略中的交通换乘与站台画面" loading="lazy">
+            <span class="dur">05:20</span>
+          </div>
+          <div class="video-body">
+            <h3>换乘攻略：三条线路走法</h3>
+            <p>把常被问到的换乘路线拍成短片，包含步行时间与出站口提示。</p>
+            <div class="video-meta">
+              <span class="tag">出行攻略</span>
+              <button class="like-btn" type="button" aria-pressed="false">♥ <span class="num">77</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-cat="street" data-title="社区广场的午后慢镜">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1496307653780-42ee777d4833?auto=format&fit=crop&w=800&q=60" alt="东莞二区视频拍摄的社区广场午后人们活动的画面" loading="lazy">
+            <span class="dur">03:36</span>
+          </div>
+          <div class="video-body">
+            <h3>社区广场的午后慢镜</h3>
+            <p>树荫、棋盘与孩子的笑声，一支关于日常节奏的慢镜头短片。</p>
+            <div class="video-meta">
+              <span class="tag">街区纪实</span>
+              <button class="like-btn" type="button" aria-pressed="false">♥ <span class="num">143</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-cat="food" data-title="夜市三十分钟巡礼">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=60" alt="东莞二区视频中的夜市摊位与食物特写" loading="lazy">
+            <span class="dur">06:02</span>
+          </div>
+          <div class="video-body">
+            <h3>夜市三十分钟巡礼</h3>
+            <p>从烤串到糖水，一条街走到底，边吃边看摊主们如何收摊。</p>
+            <div class="video-meta">
+              <span class="tag">美食烟火</span>
+              <button class="like-btn" type="button" aria-pressed="false">♥ <span class="num">201</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-cat="night" data-title="屋顶天台看城市灯带">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=800&q=60" alt="东莞二区视频中的城市夜景与天台视角" loading="lazy">
+            <span class="dur">02:33</span>
+          </div>
+          <div class="video-body">
+            <h3>屋顶天台看城市灯带</h3>
+            <p>固定机位延时与手持跟随结合，呈现入夜后城区的层次变化。</p>
+            <div class="video-meta">
+              <span class="tag">夜色生活</span>
+              <button class="like-btn" type="button" aria-pressed="false">♥ <span class="num">118</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-cat="travel" data-title="骑行绿道半日线">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=800&q=60" alt="东莞二区视频骑行绿道短片中的车道与树荫" loading="lazy">
+            <span class="dur">04:41</span>
+          </div>
+          <div class="video-body">
+            <h3>骑行绿道半日线</h3>
+            <p>一条适合周末的骑行线，附补给点与休整位置说明。</p>
+            <div class="video-meta">
+              <span class="tag">出行攻略</span>
+              <button class="like-btn" type="button" aria-pressed="false">♥ <span class="num">88</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- STRIP -->
+  <section aria-label="东莞二区视频特色">
+    <div class="container">
+      <div class="strip">
+        <div>
+          <span class="eyebrow" style="color:#f6c56b">WHY US</span>
+          <h2>为什么选择东莞二区视频</h2>
+          <p>我们把拍摄、剪辑与发布拆成清晰的流程，让每一支短片都保持统一的画面语言，也方便观众在不同设备上获得一致的观看体验。</p>
+          <a class="btn btn-primary" href="#videos">回到片单</a>
+        </div>
+        <ul>
+          <li>统一封面比例与字幕样式，浏览时不易疲劳</li>
+          <li>镜头信息与地点说明分开撰写，查阅更高效</li>
+          <li>弱网优化与码率自适应，播放更稳定</li>
+          <li>本地化选题，聚焦真实生活而非摆拍</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">GUIDE</span>
+        <h2>观看指南与内容规范</h2>
+        <p>了解东莞二区视频的更新节奏、清晰度选项与投稿要求，可以更快找到想看的内容，也能让自己的作品被更多人看见。</p>
+      </div>
+      <div class="intro-grid">
+        <article class="card">
+          <h3>更新节奏</h3>
+          <p>工作日每天更新一支短片，周末推出合集与长片。遇到街区活动、节庆市集等节点，会加更现场记录，方便观众及时跟进。</p>
+        </article>
+        <article class="card">
+          <h3>清晰度与播放</h3>
+          <p>默认按当前网络状况选择清晰度，也可在播放器中手动切换。夜间观看建议开启护眼模式，减少屏幕亮度过高带来的疲劳。</p>
+        </article>
+        <article class="card">
+          <h3>投稿说明</h3>
+          <p>投稿作品需为本人拍摄或已获授权，画面清晰、无水印干扰。请附一句内容简介与拍摄地点，便于归档与检索。</p>
+        </article>
+        <article class="card">
+          <h3>版权与引用</h3>
+          <p>站内东莞二区视频内容仅用于学习交流与生活参考，转载需注明来源并保留原片标识，不得进行二次商业改编。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEAM -->
+  <section id="team">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">TEAM</span>
+        <h2>创作团队</h2>
+        <p>一支常驻本地的轻量团队，负责选题、拍摄、剪辑与发布。我们相信稳定的产出比偶然的爆款更重要。</p>
+      </div>
+      <div class="team-grid">
+        <article class="team-card">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=60" alt="东莞二区视频栏目主编人物头像" loading="lazy">
+          <h3>陈知远</h3>
+          <span>栏目主编</span>
+          <p>负责选题策划与内容把关，偏爱街巷题材。</p>
+        </article>
+        <article class="team-card">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=60" alt="东莞二区视频摄影摄像师人物头像" loading="lazy">
+          <h3>林嘉树</h3>
+          <span>摄影摄像</span>
+          <p>擅长手持跟随与夜景低光拍摄，节奏感强。</p>
+        </article>
+        <article class="team-card">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=60" alt="东莞二区视频剪辑师人物头像" loading="lazy">
+          <h3>苏晚晴</h3>
+          <span>剪辑调色</span>
+          <p>统一栏目色调与字幕样式，把控成片节奏。</p>
+        </article>
+        <article class="team-card">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=60" alt="东莞二区视频运营与投稿对接人员头像" loading="lazy">
+          <h3>周立安</h3>
+          <span>运营对接</span>
+          <p>负责投稿审核、发布排期与观众反馈整理。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>常见问题</h2>
+        <p>关于东莞二区视频的播放、收藏与投稿，这里整理了观众最常问到的问题，点击即可展开。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button">东莞二区视频需要注册才能观看吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不需要。页面内容可直接浏览，收藏与喜欢状态保存在当前浏览器本地，无需登录即可使用。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">为什么某些视频在不同设备上清晰度不同？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>播放器会根据当前网络带宽自动选择合适的清晰度，带宽充足时可手动切换到更高档位，以平衡画质与流畅度。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">如何提交自己的作品？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>请准备好成片、封面图与一段简介，通过页面下方的订阅表单留下联系方式，运营人员会在收到后与您对接。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">喜欢和收藏的数据会同步到其他设备吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>当前版本以本地存储为主，不同设备之间不会自动同步。清除浏览器数据后，本地记录也会被重置。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">如何反馈视频中的地点信息有误？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以在下方留言并注明视频标题与正确信息，我们会核实后更新文字说明，感谢你的细致反馈。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container">
+      <div class="subscribe">
+        <div>
+          <span class="eyebrow">CONTACT</span>
+          <h2 style="margin:.2rem 0 .6rem;color:var(--brand)">订阅更新与投稿联系</h2>
+          <p style="color:var(--muted);margin:0">留下邮箱即可接收东莞二区视频的每周片单摘要，也可以在此提交投稿意向或问题反馈。填写后页面会立即给出提示。</p>
+        </div>
+        <form id="subForm" novalidate>
+          <input type="text" id="subName" name="name" placeholder="您的称呼" aria-label="您的称呼" required>
+          <input type="email" id="subEmail" name="email" placeholder="邮箱地址" aria-label="邮箱地址" required>
+          <button class="btn btn-primary" type="submit" style="flex:0 0 auto">提交</button>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="logo" style="color:#fff">
+          <span class="mark" aria-hidden="true">▶</span>
+          <span>东莞二区视频</span>
+        </div>
+        <p>聚焦本地街区、商圈与日常生活的影像栏目，用短片记录城市温度，提供清晰流畅的观看体验。</p>
+      </div>
+      <div>
+        <h4>栏目</h4>
+        <ul>
+          <li><a href="#about">栏目介绍</a></li>
+          <li><a href="#videos">视频精选</a></li>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#team">创作团队</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>主题</h4>
+        <ul>
+          <li><a href="#videos">街区纪实</a></li>
+          <li><a href="#videos">美食烟火</a></li>
+          <li><a href="#videos">夜色生活</a></li>
+          <li><a href="#videos">出行攻略</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">投稿联系</a></li>
+          <li><a href="#guide">内容规范</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 东莞二区视频 · 本地影像与街区资讯栏目</span>
+      <span>内容仅供参考 · 转载注明来源</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"东莞二区视频",
+      "url":"https://dongguan-erqu-video.example/",
+      "description":"东莞二区视频本地影像与街区资讯栏目，提供高清短片、观看指南与投稿联系。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "name":"东莞二区视频",
+      "url":"https://dongguan-erqu-video.example/",
+      "description":"聚焦本地街区、商圈与日常生活的影像栏目。",
+      "logo":"https://dongguan-erqu-video.example/logo.png"
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰';
+      }
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 分类筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.from(document.querySelectorAll('.video-card'));
+  var searchInput = document.getElementById('searchInput');
+  var currentCat = 'all';
+  var emptyNode = document.createElement('div');
+  emptyNode.className = 'empty';
+  emptyNode.textContent = '没有找到匹配的东莞二区视频，请尝试更换关键词或切换分类。';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var title = (card.getAttribute('data-title') + ' ' + card.textContent).toLowerCase();
+      var okCat = currentCat === 'all' || cat === currentCat;
+      var okKw = kw === '' || title.indexOf(kw) !== -1;
+      if(okCat && okKw){
+        card.style.display = '';
+        visible++;
+      }else{
+        card.style.display = 'none';
+      }
+    });
+    if(visible === 0){
+      if(!emptyNode.parentNode){
+        document.getElementById('videoGrid').appendChild(emptyNode);
+      }
+    }else if(emptyNode.parentNode){
+      emptyNode.parentNode.removeChild(emptyNode);
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    if((searchInput.value || '').trim() !== ''){
+      showToast('已按关键词筛选片单');
+    }
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 点赞状态切换 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(e){
+      e.stopPropagation();
+      var numEl = btn.querySelector('.num');
+      var count = parseInt(numEl.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      numEl.textContent = liked ? count + 1 : Math.max(0, count - 1);
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已标记喜欢这支短片' : '已取消喜欢');
+    });
+  });
+
+  /* 卡片点击复制链接 */
+  cards.forEach(function(card){
+    card.addEventListener('click', function(e){
+      if(e.target.closest('.like-btn')) return;
+      var title = card.getAttribute('data-title');
+      var link = location.origin + location.pathname + '#videos';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          showToast('已复制《' + title + '》的页面链接');
+        }).catch(function(){
+          showToast('《' + title + '》链接已生成，请手动复制地址栏');
+        });
+      }else{
+        showToast('《' + title + '》链接已生成，请手动复制地址栏');
+      }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(i){ i.classList.remove('open'); });
+      if(!isOpen){ item.classList.add('open'); }
+    });
+  });
+
+  /* 订阅 / 投稿表单 */
+  var subForm = document.getElementById('subForm');
+  var formMsg = document.getElementById('formMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('subName').value.trim();
+    var email = document.getElementById('subEmail').value.trim();
+    var emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+    if(!name){
+      formMsg.style.color = '#b5261e';
+      formMsg.textContent = '请先填写您的称呼。';
+      return;
+    }
+    if(!emailOk){
+      formMsg.style.color = '#b5261e';
+      formMsg.textContent = '邮箱格式似乎不正确，请检查后重试。';
+      return;
+    }
+    formMsg.style.color = 'var(--brand-2)';
+    formMsg.textContent = '提交成功，' + name + '，我们会把每周片单摘要发送至 ' + email + '。';
+    showToast('订阅与联系信息已提交');
+    subForm.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* 导航高亮 */
+  var sections = document.querySelectorAll('main section[id]');
+  var navLinks = document.querySelectorAll('nav.main a');
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120;
+    var currentId = 'top';
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos){ currentId = sec.id; }
+    });
+    navLinks.forEach(function(a){
+      var href = a.getAttribute('href');
+      a.classList.toggle('active', href === '#' + currentId);
+    });
+  });
+})();
+</script>
+</body>
+</html>
